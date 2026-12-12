@@ -1,4 +1,4 @@
-# AI Agent Room — 3D Isometric Workspace
+# AI Agent Room
 
 Proyek starter visualisasi kantor 3D *low-poly isometric* untuk memantau AI coding agents secara *real-time* melalui WebSocket & Live Hooks.
 
